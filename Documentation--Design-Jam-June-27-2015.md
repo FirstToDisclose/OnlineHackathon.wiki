@@ -112,12 +112,13 @@ e.g. video
 
 # Notion of individual Identities (aka users) 
 
-– own identity they bring with them and the ability to managing of their own data
+- own identity they bring with them and the ability to managing of their own data
 data from taking advantage from the open data online: (Data Driven)
-integrate the data across different platforms , cocoon of individual media data, implement google material design “CARDS” guidelines to guide the consistency and cohesion of design (input of title/caption are capped to fit in cards design)
-using Hangouts for meeting
-using Twitters for voting
-using Github for Repo
+
+- integrate the data across different platforms , cocoon of individual media data, implement google material design “CARDS” guidelines to guide the consistency and cohesion of design (input of title/caption are capped to fit in cards design)
+ * using Hangouts for meeting
+ * using Twitters for voting
+ * using Github for Repo
 
 # Time-based Experience
 

@@ -26,7 +26,7 @@ pitch: discovery mechanism
 judging criteria: novelty, functionality, usability, value for intended users, sustainabilty
 •code from a shanghai coder (github to cards)
 
-# Hackathon Even Chronology 
+# Hackathon Event Chronology 
 
 Individual Identity: start with a Github Account
 

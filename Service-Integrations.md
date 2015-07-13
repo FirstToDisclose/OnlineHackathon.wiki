@@ -9,7 +9,7 @@ Also see Web Component ready-made element implementation, at: https://elements.p
 
 * Others to Look At: 
 
-GitHub#
+# GitHub
 
 * Generally: 
 

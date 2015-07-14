@@ -5,3 +5,7 @@ This is one way to look at how adaptive regulations could evolve in a more fully
 http://www.irgc.org/wp-content/uploads/2012/10/2.-Robyn-LIM_Adaptive-Licensing-reg-persp_IRGC-Beijing-Jan-2013.pdf
 
 http://kenan.ethics.duke.edu/regulation/about/rethinking-regulation/
+
+http://firsttodisclose.github.io/OnlineHackathon/
+
+http://kenan.ethics.duke.edu/regulation/about/rethinking-regulation/

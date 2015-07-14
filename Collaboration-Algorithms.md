@@ -27,3 +27,5 @@ algorithm returns a score for every developer."
 ## Measuring Collaboration Performance in Virtual Organizations
 
 * http://link.springer.com/chapter/10.1007%2F978-0-387-73798-0_4
+
+> Note: The above links were provided by Jason Walsh via https://docs.google.com/document/d/1AcNteOy_OZtTrPUYC5F5VhoD3j6mlwlyuiHKrn3VA9A/edit#
